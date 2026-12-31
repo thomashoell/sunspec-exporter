@@ -279,6 +279,6 @@ jobs:
       # CRITICAL/HIGH with a fix, exit code 0
       - name: Scan image with Trivy
         if: ${{ !cancelled() }}
-        uses: dreitier/shared-ci-components/trivy-scan@8dd9b9ccce247c84df2663ab44b86164872dd801 # v1.5.7
+        uses: dreitier/shared-ci-components/trivy-scan@db24af20dc34d473d78785780c7c0cec927a94e3 # v2.0.4
         with:
           image: sunspec-exporter:ci
